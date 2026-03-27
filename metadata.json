@@ -1,0 +1,7 @@
+{
+  "name": "Tech Design Nepal AI Agent",
+  "description": "Premium AI voice agent for Tech Design Nepal International.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
